@@ -54,18 +54,7 @@ I learn by building: every concept I study is applied in practical software, dev
 A long-term systems engineering project exploring <b>x86_64</b>, <b>UEFI</b>, the <b>boot process</b>, <b>bootloader concepts</b> and <b>kernel development</b>.
 
 </td>
-<td width="50%" valign="top">
 
-<h3 align="center">C++ Project Doctor</h3>
-
-<p align="center">
-<img src="https://img.shields.io/badge/STATUS-PRODUCT%20CONCEPT-1E3A5F?style=flat-square&labelColor=0F172A" alt="Status: Product concept"/>
-</p>
-
-A developer-tool concept focused on diagnosing and helping resolve <b>C++ dependency</b> and <b>build configuration</b> problems.
-
-</td>
-</tr>
 </table>
 
 </div>
